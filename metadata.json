@@ -1,0 +1,6 @@
+{
+  "name": "MarkdownX.my.id",
+  "description": "Pembaca dan editor online Markdown & MDX yang ringan, nyaman di ponsel, dengan dukungan sintaks kustom — tanpa backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
